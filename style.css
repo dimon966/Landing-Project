@@ -985,7 +985,7 @@ footer img {
     .burger img {
         width: 42.35293960571289px;
         height: 24px;
-        margin-left: 290px;
+        margin-left: 330px;
         top: 13px;
         position: relative;
     }
@@ -1483,4 +1483,557 @@ footer img {
 .theme{
    left: 460px; 
 }
+}
+@media (width: 320px) {
+    .theme {
+        width: 48px;
+        height: 48px;
+        font-size: 18px;
+        bottom: 15px;
+        right: 15px;
+    }
+
+    header {
+        height: 70px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 15px;
+        box-sizing: border-box;
+    }
+
+    header > img {
+        width: 80px;
+        height: auto;
+        position: static;
+    }
+
+    header nav {
+        display: none;
+    }
+
+    .bt-header {
+        display: none;
+    }
+
+    .burger {
+        display: block;
+        background: none;
+        border: none;
+        padding: 0;
+    }
+
+    .burger img {
+        width: 34px;
+        height: auto;
+        position: static;
+    }
+
+    .close {
+        position: fixed;
+        top: 22px;
+        right: 15px;
+        z-index: 1001;
+        background: none;
+        border: none;
+        padding: 0;
+    }
+
+    .close img {
+        width: 26px;
+        height: auto;
+        position: static;
+    }
+
+    .burger-menu {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        background: var(--bg);
+        z-index: 1000;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .burger-menu.active {
+        display: flex;
+    }
+
+    .burger-menu.open {
+        display: flex;
+    }
+
+    .burger-menu.show {
+        display: flex;
+    }
+
+    .burger-menu a {
+        text-decoration: none;
+        color: var(--tem);
+        font-size: 22px;
+        font-weight: 500;
+    }
+
+    .sec1 {
+        display: flex;
+        flex-direction: column-reverse;
+    }
+
+    .dive1-img {
+        margin-top: 30px;
+        padding: 0 15px;
+    }
+
+    .dive1-img img {
+        width: 290px;
+        height: auto;
+        margin: 0 auto;
+        display: block;
+        position: static;
+    }
+
+    .sec1-div {
+        margin: 30px 0 0 0;
+        padding: 0 15px;
+        text-align: center;
+    }
+
+    .sec1-div img {
+        display: none;
+    }
+
+    .sec1-div h1 {
+        width: 240px;
+        height: auto;
+        margin: 0 auto 20px;
+        font-size: 24px;
+        line-height: 36px;
+    }
+
+    .sec1-div h1 br {
+        display: none;
+    }
+
+    .sec1-div p {
+        width: auto;
+        height: auto;
+        font-size: 14px;
+        line-height: 1.5;
+        position: static;
+        margin: 0 0 30px;
+    }
+
+    .sec1-div p br {
+        display: none;
+    }
+
+    .sec1-div button {
+        width: 290px;
+        height: 60px;
+        font-size: 16px;
+        border-radius: 5px;
+        position: static;
+    }
+
+    .sec1-div button:hover {
+        transform: none;
+    }
+
+    .div-h2er h2 {
+        width: auto;
+        height: auto;
+        font-size: 24px;
+        line-height: 36px;
+        text-align: center;
+        position: static;
+        margin: 70px 0 35px;
+    }
+
+    .skillserty {
+        display: block;
+        margin: 0;
+        padding: 0 15px;
+    }
+
+    .Speaking {
+        width: 260px;
+        height: auto;
+        padding: 15px;
+        margin-bottom: 20px;
+    }
+
+    .Speaking img {
+        width: 260px;
+        height: auto;
+        margin: 0 0 20px 0;
+        display: block;
+        position: static;
+    }
+
+    .Speaking h2 {
+        width: auto;
+        height: auto;
+        font-size: 20px;
+        line-height: 1.4;
+        margin: 0 0 10px;
+        position: static;
+    }
+
+    .Speaking p {
+        width: auto;
+        height: auto;
+        font-size: 13px;
+        line-height: 1.5;
+        margin: 0 0 25px;
+        position: static;
+    }
+
+    .Speaking button {
+        width: 180px;
+        height: 50px;
+        font-size: 14px;
+        margin: 0;
+        position: static;
+    }
+
+    .Writing {
+        width: 260px;
+        height: auto;
+        padding: 15px;
+        margin-bottom: 20px;
+    }
+
+    .Writing img {
+        width: 260px;
+        height: auto;
+        margin: 0 0 20px 0;
+        display: block;
+        position: static;
+    }
+
+    .Writing h2 {
+        width: auto;
+        height: auto;
+        font-size: 20px;
+        line-height: 1.4;
+        margin: 0 0 10px;
+        position: static;
+    }
+
+    .Writing p {
+        width: auto;
+        height: auto;
+        font-size: 13px;
+        line-height: 1.5;
+        margin: 0 0 25px;
+        position: static;
+    }
+
+    .Writing button {
+        width: 180px;
+        height: 50px;
+        font-size: 14px;
+        margin: 0;
+        position: static;
+    }
+
+    .Reading {
+        width: 260px;
+        height: auto;
+        padding: 15px;
+        margin-bottom: 20px;
+    }
+
+    .Reading img {
+        width: 260px;
+        height: auto;
+        margin: 0 0 20px 0;
+        display: block;
+        position: static;
+    }
+
+    .Reading h2 {
+        width: auto;
+        height: auto;
+        font-size: 20px;
+        line-height: 1.4;
+        margin: 0 0 10px;
+        position: static;
+    }
+
+    .Reading p {
+        width: auto;
+        height: auto;
+        font-size: 13px;
+        line-height: 1.5;
+        margin: 0 0 25px;
+        position: static;
+    }
+
+    .Reading button {
+        width: 180px;
+        height: 50px;
+        font-size: 14px;
+        margin: 0;
+        position: static;
+    }
+
+    .Listening {
+        width: 260px;
+        height: auto;
+        padding: 15px;
+        margin-bottom: 20px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .Listening img {
+        order: -1;
+        width: 260px;
+        height: auto;
+        margin: 0 0 20px 0;
+        display: block;
+        position: static;
+    }
+
+    .Listening h2 {
+        width: auto;
+        height: auto;
+        font-size: 20px;
+        line-height: 1.4;
+        margin: 0 0 10px;
+        position: static;
+    }
+
+    .Listening p {
+        width: auto;
+        height: auto;
+        font-size: 13px;
+        line-height: 1.5;
+        margin: 0 0 25px;
+        position: static;
+    }
+
+    .Listening button {
+        width: 180px;
+        height: 50px;
+        font-size: 14px;
+        margin: 0;
+        position: static;
+    }
+
+    .container {
+        padding: 0 15px;
+    }
+
+    .about {
+        padding: 50px 0 30px;
+    }
+
+    .about__container {
+        display: flex;
+        flex-direction: column-reverse;
+        gap: 0;
+        position: relative;
+        padding-top: 60px;
+    }
+
+    .about__title {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        font-size: 24px;
+        line-height: 1.4;
+        text-align: center;
+        margin: 0;
+    }
+
+    .about__image-wrap {
+        width: 290px;
+        margin: 0 auto 25px;
+    }
+
+    .about__image-wrap img {
+        width: 100%;
+        height: auto;
+    }
+
+    .about__text {
+        font-size: 14px;
+        line-height: 1.5;
+        text-align: center;
+        margin: 0 0 30px;
+    }
+
+    .about__stats {
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        margin: 0;
+        padding: 0;
+    }
+
+    .about__stat-number {
+        font-size: 28px;
+        line-height: 1.4;
+    }
+
+    .about__stat-label {
+        font-size: 14px;
+    }
+
+    .pricing {
+        padding: 50px 0 30px;
+    }
+
+    .pricing__title {
+        font-size: 24px;
+        line-height: 1.4;
+        margin-bottom: 40px;
+    }
+
+    .pricing__list {
+        flex-direction: column;
+        align-items: center;
+        gap: 50px;
+        margin: 0;
+        padding: 0;
+    }
+
+    .pricing__item {
+        width: 290px;
+        align-items: center;
+        text-align: center;
+    }
+
+    .pricing__item:hover {
+        transform: none;
+    }
+
+    .pricing__image-wrap {
+        height: auto;
+        margin-bottom: 20px;
+    }
+
+    .pricing__image-wrap img {
+        width: 260px;
+        height: auto;
+    }
+
+    .pricing__item-title {
+        font-size: 18px;
+        margin: 0 0 15px;
+    }
+
+    .pricing__item-text {
+        font-size: 13px;
+        margin: 0 0 20px;
+        flex-grow: 0;
+    }
+
+    .pricing__price {
+        font-size: 18px;
+    }
+
+    .pricing__period {
+        font-size: 14px;
+    }
+
+    .sec5 {
+        display: block;
+        position: relative;
+        margin-top: 40px;
+        padding: 60px 15px 0;
+        box-sizing: border-box;
+    }
+
+    .sec5-div h2 {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: auto;
+        font-size: 24px;
+        text-align: center;
+        margin: 0;
+    }
+
+    .cartinka {
+        width: 280px;
+        height: auto;
+        margin: 0 auto;
+    }
+
+    .cartinka img {
+        width: 100%;
+        height: auto;
+    }
+
+    .sec5-div p {
+        width: auto;
+        height: auto;
+        font-size: 14px;
+        line-height: 1.5;
+        text-align: center;
+        margin: 25px 0 30px;
+    }
+
+    .sec5-div p br {
+        display: none;
+    }
+
+    .rent-form input {
+        width: 290px;
+        height: 55px;
+        box-sizing: border-box;
+        font-size: 12px;
+        padding-left: 20px;
+        border-radius: 5px;
+        margin-bottom: 15px;
+    }
+
+    .rent-form button {
+        width: 290px;
+        height: 60px;
+        margin: 0;
+        font-size: 16px;
+        border-radius: 5px;
+    }
+
+    hr {
+        width: 290px;
+        margin: 40px auto 0;
+        top: 0;
+        position: static;
+    }
+
+    footer {
+        margin-top: 0;
+    }
+
+    .footerclass {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        margin: 20px 0 30px;
+    }
+
+    footer img {
+        width: 80px;
+        height: auto;
+    }
+
+    .footerclass h3 {
+        width: auto;
+        height: auto;
+        font-size: 10px;
+        text-align: center;
+        margin: 0;
+        padding: 0 10px;
+    }
 }
